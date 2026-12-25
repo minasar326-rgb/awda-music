@@ -3,21 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>مقاطع الموسيقى</title>
+  <title>ملفات الموسيقى</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.8; }
+    body { font-family: system-ui, sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.9; }
     h1 { font-size: 1.6rem; }
-    li { margin: .7rem 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { text-align: right; padding: .6rem .4rem; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    th { font-size: .85rem; color: #57606a; font-weight: 600; }
+    td.time { white-space: nowrap; font-variant-numeric: tabular-nums; color: #57606a; width: 8rem; }
+    td.dur { white-space: nowrap; color: #57606a; width: 5rem; }
     a { color: #0969da; }
   </style>
 </head>
 <body>
-  <h1>مقاطع الموسيقى</h1>
-  <ul>
-    <li><a href="clip-23m16s-to-24m07s.m4a" download>المقطع <bdi dir="ltr">23:16–24:07</bdi> (M4A)</a></li>
-    <li><a href="clip-24m10s-to-24m26s.m4a" download>المقطع <bdi dir="ltr">24:10–24:26</bdi> (M4A)</a></li>
-    <li><a href="clip-26m25s-to-29m49s.m4a" download>المقطع <bdi dir="ltr">26:25–29:49</bdi> (M4A)</a></li>
-    <li><a href="music-segments.csv" download>جدول المقاطع (CSV)</a></li>
-  </ul>
+  <h1>ملفات الموسيقى</h1>
+  <table>
+    <thead>
+      <tr><th>التوقيت</th><th>الملف</th><th>المدة</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="time"><bdi dir="ltr">20:20–30:08</bdi></td>
+        <td><a href="music-20m20s-to-end.mp3" download>music-20m20s-to-end.mp3</a></td>
+        <td class="dur"><bdi dir="ltr">9:48</bdi></td>
+      </tr>
+      <tr>
+        <td class="time"><bdi dir="ltr">7:00–8:55</bdi></td>
+        <td><a href="hymn-7m00s-to-8m55s.mp3" download>hymn-7m00s-to-8m55s.mp3</a></td>
+        <td class="dur"><bdi dir="ltr">1:55</bdi></td>
+      </tr>
+      <tr>
+        <td class="time"><bdi dir="ltr">26:00–30:08</bdi></td>
+        <td><a href="hymn-26m00s-to-end.mp3" download>hymn-26m00s-to-end.mp3</a></td>
+        <td class="dur"><bdi dir="ltr">4:08</bdi></td>
+      </tr>
+      <tr>
+        <td class="time"><bdi dir="ltr">30:00–44:24</bdi></td>
+        <td><a href="devil-30m00s-to-end%20(2).mp3" download>devil-30m00s-to-end (2).mp3</a></td>
+        <td class="dur"><bdi dir="ltr">14:24</bdi></td>
+      </tr>
+      <tr>
+        <td class="time"><bdi dir="ltr">23:16–24:07</bdi></td>
+        <td><a href="clip-23m16s-to-24m07s.m4a" download>clip-23m16s-to-24m07s.m4a</a></td>
+        <td class="dur"><bdi dir="ltr">0:51</bdi></td>
+      </tr>
+      <tr>
+        <td class="time"><bdi dir="ltr">24:10–24:26</bdi></td>
+        <td><a href="clip-24m10s-to-24m26s.m4a" download>clip-24m10s-to-24m26s.m4a</a></td>
+        <td class="dur"><bdi dir="ltr">0:16</bdi></td>
+      </tr>
+      <tr>
+        <td class="time"><bdi dir="ltr">26:25–29:49</bdi></td>
+        <td><a href="clip-26m25s-to-29m49s.m4a" download>clip-26m25s-to-29m49s.m4a</a></td>
+        <td class="dur"><bdi dir="ltr">3:24</bdi></td>
+      </tr>
+      <tr>
+        <td class="time">—</td>
+        <td><a href="music-segments.csv" download>music-segments.csv</a></td>
+        <td class="dur">—</td>
+      </tr>
+    </tbody>
+  </table>
 </body>
 </html>
